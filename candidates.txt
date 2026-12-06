@@ -1,0 +1,25 @@
+# Candidates — Bitcoin Closing Price on 7 December v2
+# Gate: 1-240 characters; exactly one exact BTC price in USD for the Binance
+# BTC/USDT daily close on 7 December + one sentence of concrete reasoning.
+# Standing v1 (01a24808-8aea-71b1-b19f-d8f102e94717, R1 #1440/2014, 0.441462, 148 chars):
+# "Bitcoin closes at $43,361 on 7 December. Sellers exhaust after the $40,703 capitulation wick and dip buyers step in to reclaim the 5 December close."
+# v1 weakness: the wick level is slightly off the actual low ($40,833).
+# Price context 6 Dec: ~$43,900-45,130; 5 Dec close $43,078.71; 5 Dec low $40,832.87;
+# 4 Dec close $45,500; RSI 15.
+#
+# WINNER: B1 (169 chars)
+B1: Bitcoin closes at $44,217 on 7 December. Buyers defend the $43,000 reclaim after the $40,833 capitulation low, squeezing shorts into the $45,000 round-number resistance.
+# RUNNER-UP: B3 (171 chars)
+B3: Bitcoin closes at $45,382 on 7 December. Oversold RSI at 15 forces a relief rally that clears the $45,000 level as liquidated shorts fuel dip-buying into the weekly close.
+B2 (174): Bitcoin closes at $42,684 on 7 December. The dead-cat bounce fades at the $45,400 intraday high and sellers retest the $40,833 low as Fed-week caution keeps buyers sidelined.
+B4 (178): Bitcoin closes at $43,957 on 7 December. Price coils between the $40,833 capitulation low and the $45,400 high while the $40,000 put wall caps downside into the 7 December close.
+B5 (176): Bitcoin closes at $46,104 on 7 December. Dip buyers step in above the $43,079 5 December close and momentum chases the $45,923 6 December high as quantum-fear selling exhausts.
+#
+# Selection
+# B1 wins: the most deliberate price of the set, with the most concrete
+# mechanism — buyers defending the $43,000 reclaim after the verified $40,833
+# capitulation low, squeezing shorts into $45,000 round-number resistance —
+# and the number sits inside the range its own reasoning describes.
+# Runner-up B3: the oversold-RSI relief-rally mechanism is concrete, but the
+# $45,382 call leans on liquidated shorts alone and clears $45,000 on a
+# single driver where B1 names two levels plus a flow.
